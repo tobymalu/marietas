@@ -4,6 +4,7 @@
 import type { CollectionEntry } from "astro:content";
 import { render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
+import { categoryLabel } from "../../lib/guides";
 import { absoluteImageUrl } from "../../lib/images";
 import { faqSchema, organizationId } from "../../lib/schema";
 import { site, type SiteLanguage } from "../../lib/site";
@@ -79,7 +80,7 @@ const schemas = [
         <ol class="guide__breadcrumb">
           <li><a href={en ? "/en/" : "/"}>{copy.home}</a></li>
           <li><a href={guidesHref}>{copy.guides}</a></li>
-          <li aria-current="page">{data.categoria}</li>
+          <li aria-current="page">{categoryLabel(data.categoria)}</li>
         </ol>
       </nav>
       <h1>{data.h1}</h1>

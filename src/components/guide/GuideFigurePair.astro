@@ -1,0 +1,58 @@
+---
+// Dos imágenes verticales lado a lado dentro de una guía (una columna en móvil).
+import Photo from "../Photo.astro";
+
+interface Item {
+  src: string;
+  alt: string;
+}
+
+interface Props {
+  images: [Item, Item];
+  caption?: string;
+}
+
+const { images, caption } = Astro.props;
+---
+
+<figure class="figure-pair not-prose">
+  <div class="figure-pair__grid">
+    {
+      images.map((image) => (
+        <Photo
+          src={image.src}
+          alt={image.alt}
+          sizes="(max-width: 640px) 100vw, 380px"
+          widths={[380, 570, 760]}
+        />
+      ))
+    }
+  </div>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<style>
+  .figure-pair {
+    margin: 2.5rem 0;
+  }
+  .figure-pair__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  figcaption {
+    margin-top: 0.6rem;
+    color: var(--color-muted);
+    font-size: 0.82rem;
+  }
+  @media (max-width: 640px) {
+    .figure-pair__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

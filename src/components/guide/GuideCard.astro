@@ -1,6 +1,6 @@
 ---
 // Tarjeta de una guía (blog y home).
-import { guideHref, type Guide } from "../../lib/guides";
+import { categoryLabel, guideHref, type Guide } from "../../lib/guides";
 import type { SiteLanguage } from "../../lib/site";
 import Photo from "../Photo.astro";
 
@@ -30,7 +30,7 @@ const read = lang === "en" ? "Read the guide" : "Leer la guía";
     />
   </a>
   <div class="guide-card__body">
-    <p class="guide-card__category">{guide.data.categoria}</p>
+    <p class="guide-card__category">{categoryLabel(guide.data.categoria)}</p>
     <Heading class="guide-card__title">
       <a href={href}>{guide.data.title}</a>
     </Heading>

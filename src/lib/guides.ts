@@ -20,3 +20,15 @@ export function guideHref(guide: Guide, lang: SiteLanguage = "es") {
     ? `/en/guide/${guide.data.categoria}/${guide.id}/`
     : `/guia/${guide.data.categoria}/${guide.id}/`;
 }
+
+// Nombre visible de cada categoría (el slug de la URL va sin acentos).
+const categoryLabels: Record<string, string> = {
+  actividades: "Actividades",
+  conservacion: "Conservación",
+  activities: "Activities",
+  conservation: "Conservation",
+};
+
+export function categoryLabel(slug: string) {
+  return categoryLabels[slug] ?? slug.charAt(0).toUpperCase() + slug.slice(1);
+}
