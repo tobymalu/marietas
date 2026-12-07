@@ -3,8 +3,8 @@ nombre: Hidden Beach Tour
 h1: "Hidden Beach Tour: Swim Into the Islas Marietas' Secret Beach"
 resumen: The full classic tour —snorkeling, kayaking, paddleboarding, Nopalera Beach, breakfast, lunch and open bar— plus 30 to 45 minutes inside Hidden Beach, the most famous crater beach in the Mexican Pacific.
 seo:
-  meta_title: "Hidden Beach Tour Puerto Vallarta & Punta Mita: How to Visit, Prices"
-  meta_description: "How to visit Hidden Beach from Puerto Vallarta: swim in through the cave with a guide. Ages 12–60. From {precio} + {brazalete} CONANP and {impuesto} port fees."
+  meta_title: "Hidden Beach Tour from Puerto Vallarta: How to Visit & 2026 Prices"
+  meta_description: "Visit Hidden Beach, off Punta Mita, from Puerto Vallarta: swim in through the cave. Ages 12–60. From {precio} + {brazalete} CONANP & {impuesto} port fees."
   og_image: /imgMarietas/playa-escondida/playa-escondida-crater-islas-marietas.jpg
   noindex: false
 precios:
