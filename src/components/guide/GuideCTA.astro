@@ -7,9 +7,12 @@ import { whatsappUrl, type SiteLanguage } from "../../lib/site";
 interface Props {
   lang?: SiteLanguage;
   variant?: "tours" | "both";
+  /** Guía de origen para el mensaje de WhatsApp (p. ej. el título). */
+  context?: string;
 }
 
-const { lang = "es", variant = "tours" } = Astro.props;
+const { lang = "es", variant = "tours", context } = Astro.props;
+const whatsappContext = `${lang === "en" ? "Guide" : "Guía"}: ${context ?? (lang === "en" ? "Islas Marietas guides" : "Guías Islas Marietas")}`;
 const base = lang === "en" ? "/en/tours/" : "/tours/";
 const copy =
   lang === "en"
@@ -60,7 +63,7 @@ const both = variant === "both";
         </a>
       )
     }
-    <a class="guide-cta__link" href={whatsappUrl()} target="_blank" rel="noreferrer"
+    <a class="guide-cta__link" href={whatsappUrl(whatsappContext, lang)} target="_blank" rel="noreferrer"
       >{copy.whatsapp} <span aria-hidden="true">↗</span></a
     >
   </div>

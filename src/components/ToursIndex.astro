@@ -48,7 +48,7 @@ const copy =
       <h2>{copy.helpTitle}</h2>
       <p>{copy.helpText}</p>
     </div>
-    <a class="button button--accent" href={whatsappUrl()} target="_blank" rel="noreferrer">
+    <a class="button button--accent" href={whatsappUrl(lang === "en" ? "Help choosing a tour" : "Ayuda para elegir tour", lang)} target="_blank" rel="noreferrer">
       {copy.helpCta} <span aria-hidden="true">↗</span>
     </a>
   </section>

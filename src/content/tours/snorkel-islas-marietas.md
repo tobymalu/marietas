@@ -39,7 +39,16 @@ duracion: 8.5 horas
 destacado: false
 orden: 2
 badges: [Ideal para familias, Snorkel y kayak]
-ultima_actualizacion: 2026-10-17
+faq:
+  - question: "¿Este tour entra a la Playa Escondida (Playa del Amor)?"
+    answer: "No. El tour tradicional recorre el archipiélago con snorkel, kayak y paddleboard y desembarca en la Playa Nopalera, pero no entra al cráter. Si quieres conocer la Playa del Amor, elige el Tour Playa Escondida."
+  - question: "¿Pueden ir niños y adultos mayores?"
+    answer: "Sí, el tour es apto para todas las edades. Hay tarifas especiales para menores de 6 a 11 años e infantes de 1 a 5 años, y todas las actividades en el agua se hacen con chaleco salvavidas."
+  - question: "¿Qué cargos se pagan aparte?"
+    answer: "En el muelle se pagan {cargos} por persona. Te recomendamos llevar efectivo."
+  - question: "¿Qué días sale y desde dónde?"
+    answer: "Sale de martes a domingo a las 9:00 AM desde la Terminal Marítima de Puerto Vallarta, con punto alterno en el muelle de Nuevo Vallarta a las 8:15 AM. Los lunes el parque está cerrado."
+ultima_actualizacion: 2026-12-06
 ---
 
 > **En resumen:** un día de aventura en el Parque Nacional Islas Marietas a bordo de un crucero tipo catamarán, con desayuno, comida parrillada, barra libre en el regreso, equipo para snorkel, kayak y paddleboard, y visita a Playa Nopalera. **Este recorrido NO incluye el acceso al cráter ni a la Playa Escondida (Playa del Amor).**

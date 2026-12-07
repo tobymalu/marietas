@@ -8,6 +8,7 @@ import { site, whatsappUrl } from "../../../lib/site";
   title="Contact | Islas Marietas"
   description="Talk to our local team and plan your Islas Marietas adventure."
   alternateUrl="/contacto/"
+  whatsappContext="Contact page"
 >
   <section class="container contact-page">
     <div>
@@ -19,7 +20,7 @@ import { site, whatsappUrl } from "../../../lib/site";
       </p>
     </div><div class="contact-links">
       <a
-        href={whatsappUrl()}><span>WhatsApp</span><strong>Message us directly ↗</strong></a
+        href={whatsappUrl("Contact page", "en")}><span>WhatsApp</span><strong>Message us directly ↗</strong></a
       ><a href={`tel:${site.phone.e164}`}
         ><span>Phone</span><strong>{site.phone.display}</strong></a
       ><a href={`mailto:${site.email}`}

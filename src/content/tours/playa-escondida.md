@@ -3,8 +3,8 @@ nombre: Tour Playa Escondida (Playa del Amor)
 h1: "Tour Playa Escondida: entra nadando a la Playa del Amor en Islas Marietas"
 resumen: Todo el tour tradicional —snorkel, kayak, paddleboard, Playa Nopalera, desayuno, comida y barra libre— más 30 a 45 minutos dentro de la Playa Escondida, el cráter más famoso del Pacífico mexicano.
 seo:
-  meta_title: "Tour Playa Escondida (Playa del Amor) Islas Marietas: Precio 2026"
-  meta_description: Entra nadando a la Playa Escondida en Islas Marietas. Tour con snorkel, kayak, Playa Nopalera, comida y barra libre, más 30 a 45 minutos en la Playa del Amor. De 12 a 60 años.
+  meta_title: "Playa Escondida (Playa del Amor): cómo entrar, requisitos y precio 2026"
+  meta_description: "Cómo entrar a Playa Escondida: nado por la cueva con chaleco y guía, de 12 a 60 años. Desde {precio} + CONANP {brazalete} y portuario {impuesto}."
   og_image: /imgMarietas/playa-escondida/playa-escondida-crater-islas-marietas.jpg
   noindex: false
 precios:
@@ -42,7 +42,18 @@ duracion: Día completo
 destacado: true
 orden: 1
 badges: [Cupo limitado, De 12 a 60 años]
-ultima_actualizacion: 2026-10-17
+faq:
+  - question: "¿Cómo se entra a la Playa Escondida?"
+    answer: "Se entra nadando unos metros por un túnel de roca, con chaleco salvavidas y el equipo de seguridad que te da el guía, en el horario que asigna la CONANP. Ya dentro del cráter disfrutas de 30 a 45 minutos en la playa."
+  - question: "¿Qué requisitos hay para entrar? ¿Hay límite de edad?"
+    answer: "Hay que tener entre 12 y 60 años, saber nadar y sentirse cómodo en mar abierto. No se permite la entrada a menores de 12 ni a mayores de 60, y el acceso puede suspenderse si la marea o el oleaje no son seguros."
+  - question: "¿Cuántas personas pueden entrar y qué días abre?"
+    answer: "La CONANP fija un cupo diario limitado y horarios por grupo, por eso conviene reservar con anticipación. La Playa del Amor abre de miércoles a domingo; cierra lunes y martes para la recuperación del ecosistema."
+  - question: "¿Qué es el brazalete CONANP y está incluido en el precio?"
+    answer: "Es la cuota de conservación del Parque Nacional Islas Marietas. No está incluida en el precio del tour: en el muelle se pagan {cargos} por persona."
+  - question: "¿Cuál es la diferencia con el tour tradicional?"
+    answer: "Es el mismo día completo (snorkel, kayak, paddleboard, Playa Nopalera, desayuno, comida y barra libre) más 30 a 45 minutos dentro de la Playa Escondida. El tour tradicional no entra a la playa, cuesta menos y es apto para todas las edades."
+ultima_actualizacion: 2026-12-06
 ---
 
 > **En resumen:** es el mismo día completo del tour tradicional —desayuno, snorkel, kayak, paddleboard, Playa Nopalera, comida parrillada y barra libre en el regreso— con un extra que pocos pueden vivir: **30 a 45 minutos dentro de la Playa Escondida**, a la que se entra nadando por un túnel de roca. Cupo limitado por la CONANP y **solo para personas de 12 a 60 años**.

@@ -4,7 +4,9 @@ import Layout from "../../layouts/Layout.astro";
 import { whatsappUrl } from "../../lib/site";
 import PhotoCarousel from "../../components/PhotoCarousel.astro";
 import TourLogistics from "../../components/TourLogistics.astro";
-import { adultPrice, tourPriceNote } from "../../lib/tours";
+import GuideFaq from "../../components/guide/GuideFaq.astro";
+import { tourSchemas } from "../../lib/schema";
+import { adultPrice, fillTourTokens, tourPriceNote } from "../../lib/tours";
 
 export async function getStaticPaths() {
   const tours = await getCollection("tours");
@@ -21,6 +23,17 @@ const { tour, hasEnglish } = Astro.props;
 const { Content } = await render(tour);
 const price = adultPrice(tour.data.precios);
 const priceNote = tourPriceNote(tour.data, "es");
+// Textos SEO y FAQ con marcadores ({precio}, {brazalete}…) ya rellenos.
+const fill = (text: string) => fillTourTokens(text, tour.data.precios, "es");
+const faq = tour.data.faq.map((item) => ({
+  question: fill(item.question),
+  answer: fill(item.answer),
+}));
+const schemas = await tourSchemas({
+  data: { ...tour.data, faq },
+  path: `/tours/${tour.id}/`,
+  lang: "es",
+});
 const updatedDate = tour.data.ultima_actualizacion?.toLocaleDateString(
   "es-MX",
   { timeZone: "UTC", dateStyle: "long" },
@@ -31,14 +44,20 @@ const operatesThisMonth =
 ---
 
 <Layout
-  title={tour.data.seo.meta_title}
-  description={tour.data.seo.meta_description}
+  title={fill(tour.data.seo.meta_title)}
+  description={fill(tour.data.seo.meta_description)}
   canonical={tour.data.seo.canonical}
   ogImage={tour.data.seo.og_image}
   noindex={tour.data.seo.noindex}
   type="article"
   alternateUrl={hasEnglish ? `/en/tours/${tour.id}/` : undefined}
+  whatsappContext={tour.data.nombre}
 >
+  {
+    schemas.map((schema) => (
+      <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))
+  }
   <article class="tour-detail">
     <div class="container">
       <div class="tour-detail__intro">
@@ -61,7 +80,8 @@ const operatesThisMonth =
     </div>
     <div class="container tour-detail__columns">
       <div class="prose">
-        <Content />{
+        <Content />
+        <GuideFaq items={faq} lang="es" />{
           updatedDate && (
             <p class="updated">Última actualización: {updatedDate}</p>
           )
@@ -90,7 +110,7 @@ const operatesThisMonth =
         {priceNote && <p class="price-note">{priceNote}</p>}
         <a
           class="button"
-          href={whatsappUrl()}
+          href={whatsappUrl(tour.data.nombre, "es")}
           target="_blank"
           rel="noreferrer"
           data-whatsapp-cta

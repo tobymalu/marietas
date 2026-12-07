@@ -67,6 +67,7 @@ const schemas = [
   noindex={data.noindex}
   type="article"
   alternateUrl={data.alternate}
+  whatsappContext={`${en ? "Guide" : "Guía"}: ${data.title}`}
 >
   {
     schemas.map((schema) => (

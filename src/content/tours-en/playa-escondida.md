@@ -3,8 +3,8 @@ nombre: Hidden Beach Tour
 h1: "Hidden Beach Tour: Swim Into the Islas Marietas' Secret Beach"
 resumen: The full classic tour —snorkeling, kayaking, paddleboarding, Nopalera Beach, breakfast, lunch and open bar— plus 30 to 45 minutes inside Hidden Beach, the most famous crater beach in the Mexican Pacific.
 seo:
-  meta_title: "Hidden Beach Tour, Islas Marietas: 2026 Price & Requirements"
-  meta_description: Swim into Hidden Beach in the Islas Marietas. Tour with snorkeling, kayaking, Nopalera Beach, lunch and open bar, plus 30 to 45 minutes on Hidden Beach. Ages 12 to 60.
+  meta_title: "Hidden Beach Tour Puerto Vallarta & Punta Mita: How to Visit, Prices"
+  meta_description: "How to visit Hidden Beach from Puerto Vallarta: swim in through the cave with a guide. Ages 12–60. From {precio} + {brazalete} CONANP and {impuesto} port fees."
   og_image: /imgMarietas/playa-escondida/playa-escondida-crater-islas-marietas.jpg
   noindex: false
 precios:
@@ -42,7 +42,18 @@ duracion: Full day
 destacado: true
 orden: 1
 badges: [Limited spots, Ages 12 to 60]
-ultima_actualizacion: 2026-10-17
+faq:
+  - question: "How do you get into Hidden Beach?"
+    answer: "You swim a few meters through a rock tunnel, wearing a life jacket and the safety gear your guide provides, at the time slot assigned by CONANP. Once inside the crater you enjoy 30 to 45 minutes on the beach."
+  - question: "What are the requirements? Is there an age limit?"
+    answer: "You must be between 12 and 60 years old, know how to swim and feel comfortable in open water. Children under 12 and adults over 60 are not allowed in, and access may be suspended if the tide or swell isn't safe."
+  - question: "How many people can visit and which days is it open?"
+    answer: "CONANP sets a limited daily capacity and time slots per group, so it's best to book ahead. Hidden Beach is open Wednesday to Sunday and closed on Mondays and Tuesdays so the ecosystem can recover."
+  - question: "What is the CONANP bracelet and is it included?"
+    answer: "It's the Islas Marietas National Park conservation fee. It is not included in the tour price: at the pier you pay {cargos} per person."
+  - question: "How is it different from the classic tour?"
+    answer: "It's the same full day (snorkeling, kayaking, paddleboarding, Nopalera Beach, breakfast, lunch and open bar) plus 30 to 45 minutes inside Hidden Beach. The classic tour doesn't enter the beach, costs less and is open to all ages."
+ultima_actualizacion: 2026-12-06
 ---
 
 > **At a glance:** the same full day as the classic tour —breakfast, snorkeling, kayaking, paddleboarding, Nopalera Beach, grilled lunch and an open bar on the way back— with an extra very few people get to enjoy: **30 to 45 minutes inside Hidden Beach**, which you reach by swimming through a rock tunnel. Limited spots set by CONANP and **for ages 12 to 60 only**.

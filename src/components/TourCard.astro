@@ -73,7 +73,7 @@ const copy =
       <a class="tour-card__button" href={href}>
         {copy.details} <span aria-hidden="true">→</span>
       </a>
-      <a class="tour-card__link" href={whatsappUrl()} target="_blank" rel="noreferrer">
+      <a class="tour-card__link" href={whatsappUrl(data.nombre, lang)} target="_blank" rel="noreferrer">
         {price ? copy.book : copy.ask} <span aria-hidden="true">↗</span>
       </a>
     </div>

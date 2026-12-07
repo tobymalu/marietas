@@ -4,7 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineConfig, fontProviders } from "astro/config";
 
 export default defineConfig({
-  site: "https://www.islamarietas.com",
+  // Dominio canónico sin www (debe coincidir con site.url en src/lib/site.ts).
+  site: "https://islamarietas.com",
   output: "static",
   // CSS dentro del HTML: evita peticiones de hojas de estilo que bloquean el render.
   build: {

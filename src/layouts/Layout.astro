@@ -19,6 +19,8 @@ interface Props {
   type?: "website" | "article";
   lang?: "es" | "en";
   alternateUrl?: string;
+  /** Tour o página para el mensaje prellenado del botón flotante de WhatsApp. */
+  whatsappContext?: string;
 }
 
 const {
@@ -30,16 +32,23 @@ const {
   type = "website",
   lang = "es",
   alternateUrl,
+  whatsappContext,
 } = Astro.props;
 // JPG de 1200 px generado por Astro (las redes no leen AVIF de forma fiable).
 const absoluteImage = await absoluteImageUrl(ogImage);
-const currentUrl = canonical.startsWith("http")
-  ? canonical
-  : new URL(canonical, site.url).href;
+// Toda URL propia (relativa o absoluta, con o sin www) sale con el dominio
+// canónico de site.url, sin depender de la redirección del servidor.
+const absoluteUrl = (path: string) => {
+  const url = new URL(path, site.url);
+  if (url.hostname.replace(/^www\./, "") === new URL(site.url).hostname) {
+    url.protocol = "https:";
+    url.hostname = new URL(site.url).hostname;
+  }
+  return url.href;
+};
+const currentUrl = absoluteUrl(canonical);
 const alternateLanguage = lang === "es" ? "en" : "es";
-const alternateHref = alternateUrl
-  ? new URL(alternateUrl, site.url).href
-  : currentUrl;
+const alternateHref = alternateUrl ? absoluteUrl(alternateUrl) : currentUrl;
 const defaultHref = lang === "en" && alternateUrl ? alternateHref : currentUrl;
 const copy =
   lang === "en"
@@ -107,7 +116,7 @@ const copy =
     <a class="skip-link" href="#main-content">{copy.skip}</a>
     <main id="main-content"><slot /></main>
     <Footer lang={lang} />
-    <WhatsAppFloat lang={lang} />
+    <WhatsAppFloat lang={lang} context={whatsappContext} />
     <CookieBanner lang={lang} />
   </body>
 </html>

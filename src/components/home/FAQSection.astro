@@ -32,7 +32,7 @@ const copy =
     <p class="faq__lede">{copy.lede}</p>
     <a
       class="text-link"
-      href={whatsappUrl()}
+      href={whatsappUrl(lang === "en" ? "Home – FAQ" : "Inicio – preguntas frecuentes", lang)}
       target="_blank"
       rel="noreferrer">{copy.cta} <span aria-hidden="true">↗</span></a
     >

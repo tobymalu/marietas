@@ -39,7 +39,16 @@ duracion: 8.5 hours
 destacado: false
 orden: 2
 badges: [Family friendly, Snorkel & kayak]
-ultima_actualizacion: 2026-10-17
+faq:
+  - question: "Does this tour go into Hidden Beach?"
+    answer: "No. The classic tour explores the archipelago with snorkeling, kayaking and paddleboarding and lands at Nopalera Beach, but it doesn't enter the crater. To visit Hidden Beach, choose the Hidden Beach Tour."
+  - question: "Can children and older adults join?"
+    answer: "Yes, the tour is open to all ages. There are special rates for children aged 6 to 11 and infants aged 1 to 5, and every water activity is done with a life jacket."
+  - question: "What fees are paid separately?"
+    answer: "At the pier you pay {cargos} per person. We recommend bringing cash."
+  - question: "Which days does it run and where does it leave from?"
+    answer: "It runs Tuesday to Sunday at 9:00 AM from the Puerto Vallarta Cruise Terminal, with an alternate pickup at the Nuevo Vallarta pier at 8:15 AM. The park is closed on Mondays."
+ultima_actualizacion: 2026-12-06
 ---
 
 > **At a glance:** an adventure day in the Islas Marietas National Park aboard a catamaran-style cruise, with breakfast, a grilled lunch, an open bar on the way back, snorkeling, kayak and paddleboard gear, and a stop at Nopalera Beach. **This tour does NOT include access to the crater or Hidden Beach.**

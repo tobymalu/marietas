@@ -43,6 +43,9 @@ const tourSchema = z.object({
     .optional(),
   badges: z.array(z.string()).default([]),
   orden: z.number().int().default(99),
+  // Preguntas frecuentes visibles en la ficha; también generan JSON-LD FAQPage.
+  // Admiten los marcadores {precio}, {brazalete}, {impuesto} y {cargos}.
+  faq: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),
   meses: z.array(z.number().int().min(1).max(12)).default([]),
   // La primera foto es la portada del carrusel y de la tarjeta del tour.
   galeria: z

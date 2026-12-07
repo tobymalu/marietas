@@ -1,5 +1,5 @@
 ---
-import { site, type SiteLanguage } from "../../lib/site";
+import { site, whatsappMessage, type SiteLanguage } from "../../lib/site";
 import PageHero from "../PageHero.astro";
 
 interface Props {
@@ -71,7 +71,7 @@ const messageLabels = {
     class="booking"
     data-booking-form
     data-whatsapp={site.whatsapp.number}
-    data-message={site.whatsapp.message}
+    data-message={whatsappMessage(lang === "en" ? "Home – availability form" : "Inicio – formulario de disponibilidad", lang)}
     data-labels={JSON.stringify(messageLabels)}
     action={`https://wa.me/${site.whatsapp.number}`}
     method="get"

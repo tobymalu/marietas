@@ -2,15 +2,18 @@
 import { whatsappUrl } from "../lib/site";
 interface Props {
   lang?: "es" | "en";
+  /** Tour o página de origen para el mensaje prellenado. */
+  context?: string;
 }
-const { lang = "es" } = Astro.props;
+const { lang = "es", context } = Astro.props;
+const message = context ?? (lang === "en" ? "General information" : "Información general");
 const label = lang === "en" ? "Book via WhatsApp" : "Reserva por WhatsApp";
 ---
 
 <a
   class="whatsapp-float"
   data-whatsapp-float
-  href={whatsappUrl()}
+  href={whatsappUrl(message, lang)}
   target="_blank"
   rel="noreferrer"
   aria-label={label}
